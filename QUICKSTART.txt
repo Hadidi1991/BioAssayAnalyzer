@@ -1,0 +1,55 @@
+BIOASSAY ANALYZER - QUICK START
+
+This is a Python + Streamlit application. You need Python 3.10 or newer installed.
+
+### Windows (Recommended)
+
+1. Extract the zip / clone the folder
+2. Open PowerShell in this folder
+3. Run:
+
+   .\setup.ps1
+
+4. After it finishes, run:
+
+   .\run.ps1
+
+   (or just double-click `run.bat`)
+
+The app will open in your browser.
+
+---
+
+### If you don't have the helper scripts
+
+Open a terminal / PowerShell and run:
+
+```bash
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1     # Windows PowerShell
+pip install -r requirements.txt
+streamlit run bioassay_analyzer.py
+```
+
+On Mac/Linux:
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run bioassay_analyzer.py
+```
+
+---
+
+### No Python? Use the web version instead
+
+Ask the person who sent you this for the online link (deployed on Streamlit Cloud). No installation needed.
+
+---
+
+TIPS:
+- The first run after installation can take a minute while packages download.
+- Paste your data from Excel into the big text box, then click "Analyze Data".
+- Use the "Clear results" button to start over.
+
+Enjoy!
